@@ -1,0 +1,20 @@
+{
+  "name": "auth0_server_python",
+  "package": "auth0-server-python",
+  "version": "1.0.0",
+  "title": "مكتبة auth0_server_python للغة APL",
+  "description": "مكتبة auth0_server_python للغة APL. كلمات عربية للغة APL تلف حزمة auth0_server_python.",
+  "entry": "auth0_server_python_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "auth0-server-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "auth0_server_python"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-auth0_server_python"
+}
